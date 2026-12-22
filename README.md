@@ -2,6 +2,8 @@
 
 A standalone, portable Windows tool (`OCSigInstaller.exe`) for installing, previewing, and assigning email signatures in **Outlook Classic (2016, 2019, 2021, 2024, and Microsoft 365)**.
 
+![OC Sig Installer](Screenshot.png)
+
 ## Features
 - **Zero dependencies**: Single portable `.exe` built on `.NET Framework 4.x` (built into Windows 10/11). No installation or external DLLs required.
 - **Full Outlook Classic version support (2016–latest)**: Automatically detects Office version (`16.0`+ and Click-to-Run / App Paths build version), custom or default signatures folder, and default Outlook profile.
